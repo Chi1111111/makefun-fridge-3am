@@ -4,7 +4,12 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/Chi1111111/makefun-fridge-3am/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d/Chi1111111/makefun-fridge-3am/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d)
 
-One image: fridge food holding its secret 3 a.m. meeting.
+The leftovers are in session on the middle shelf.
+The milk stands guard with a toothpick spear.
+The cake, missing one slice, denies everything.
+Their agenda passes unanimously: blame the cat.
+The program copies the finished square image to entry.png.
+It verifies the JPEG bytes and the one mebibyte size cap.
 
 ## Run it
 
